@@ -9,6 +9,8 @@ This was created for a school project in the Medialogy line, Aalborg university 
 
 The Instructions are as follows:
 
+The Instructions are as follows:
+
 1. Download the repository for both the server and the client.
 2. Open both projects in the Eclipse IDE
 3. Run the server.
