@@ -1,4 +1,4 @@
-Here is a list of the current features of the server:
+# A server has the following features
 
 * Multiple clients can connect to the server
 * The server will receive and store player names, classes, teams, health and ready status.
