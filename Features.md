@@ -5,10 +5,12 @@ Here is a list of the current features of the server:
 * The server will send all this player information to the clients
 * The game will start once every player is ready
 * The server calculates damage done to players and update their health value
-* 
 
 # Features not implemented
-* 
+* Send damage information to clients
+
+# Known issues
+* When the game has started the fourth player is not able to send any information to the server, which makes the program stagnant since it waits for input from each player
 
 # Development issues:
 
