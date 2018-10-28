@@ -13,7 +13,7 @@ First we produced a product backlog, which looks as follows:
 * Handle teams. 
 * Players should be notified when other players connect. 
 
-For planning the sprints a web application called ClickUp was used, where each sprint would be split up in a graphical interface that is easy to read. With this application you are able to add tasks to each sprint where each task could be assigned a status, such as "Complete", "pending", "In progress" and "not working".
+For planning the sprints a web application called ClickUp was used, where each sprint would be split up in a graphical interface that is easy to read. With this application you are able to add tasks to each sprint where each task could be assigned a status, such as "Complete", "pending", "In progress" and "not working". Each sprint will be shown in the following figures.
 
 ## First sprint
 ![](https://i.gyazo.com/292f793a3624b3f3eb368cb0b1772fb5.png)
