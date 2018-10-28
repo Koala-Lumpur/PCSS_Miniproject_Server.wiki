@@ -7,7 +7,7 @@ First we produced a product backlog, which looks as follows:
 * You should be able to enter commands in the server console. 
 * Implement a lobby system. 
 * The server should be able to store the class of a player and their health. 
-* Send player information to clients in the lobby displaying names classes and teams 
+* Send player information to clients in the lobby displaying names classes and teams.
 * Should be able to process turns and player interaction. 
 * Calculate results from turns. 
 * Handle teams. 
